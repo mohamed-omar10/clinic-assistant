@@ -1,0 +1,1 @@
+"""University Clinic Assistant package."""
